@@ -1,0 +1,11 @@
+{
+  "name": "email-marketing-premium",
+  "description": "Create, audit, and code professional email marketing assets: premium campaigns, transactional emails, lifecycle flows, newsletters, responsive HTML with inline CSS, Outlook-safe markup, accessibility, deliverability, and QA checklists.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fabio Padilha"
+  },
+  "homepage": "https://github.com/fabio-padilha/email-marketing",
+  "repository": "https://github.com/fabio-padilha/email-marketing",
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "email-marketing-premium",
+  "description": "Marketplace for the Email Marketing Premium plugin: professional email campaigns, transactional emails, lifecycle flows, responsive HTML, deliverability, and accessibility.",
+  "owner": {
+    "name": "Fabio Padilha",
+    "email": "ti@makertechlabs.com.br"
+  },
+  "plugins": [
+    {
+      "name": "email-marketing-premium",
+      "source": "./",
+      "description": "Create, audit, and code professional email marketing assets: premium campaigns, transactional emails, lifecycle flows, newsletters, responsive HTML with inline CSS, Outlook-safe markup, accessibility, deliverability, and QA checklists.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fabio Padilha"
+      }
+    }
+  ]
+}

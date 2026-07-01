@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>{{subject}}</title>
+  <style>
+    html, body { margin:0 !important; padding:0 !important; width:100% !important; }
+    table { border-spacing:0 !important; border-collapse:collapse !important; }
+    img { border:0; display:block; }
+    @media screen and (max-width:600px) {
+      .container { width:100% !important; }
+      .px { padding-left:20px !important; padding-right:20px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f5f5;">
+  <center role="article" aria-roledescription="email" lang="{{lang}}" style="width:100%; background-color:#f5f5f5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff;">
+            <tr>
+              <td class="px" style="padding:32px; font-family:Arial, Helvetica, sans-serif; color:#111111;">
+                <h1 style="margin:0 0 16px 0; font-size:24px; line-height:32px;">{{headline}}</h1>
+                <p style="margin:0 0 20px 0; font-size:16px; line-height:25px; color:#333333;">{{transaction_summary}}</p>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #eeeeee;">
+                  <tr>
+                    <td style="padding:14px 16px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#666666; border-bottom:1px solid #eeeeee;">{{detail_label_1}}</td>
+                    <td align="right" style="padding:14px 16px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#111111; border-bottom:1px solid #eeeeee;">{{detail_value_1}}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#666666;">{{detail_label_2}}</td>
+                    <td align="right" style="padding:14px 16px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#111111;">{{detail_value_2}}</td>
+                  </tr>
+                </table>
+
+                <p style="margin:24px 0 0 0; font-size:14px; line-height:22px; color:#555555;">{{support_text}}</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>

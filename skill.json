@@ -1,0 +1,40 @@
+{
+  "name": "email-marketing-premium",
+  "version": "1.0.0",
+  "description": "Agent Skill for premium email marketing strategy, copy, HTML email, responsive inline CSS, Outlook compatibility, transactional emails, lifecycle flows, deliverability, accessibility, and QA.",
+  "license": "MIT",
+  "author": "Fabio Padilha",
+  "homepage": "https://github.com/fabio-padilha/email-marketing",
+  "keywords": [
+    "agent-skill",
+    "claude-code",
+    "email-marketing",
+    "html-email",
+    "responsive-email",
+    "inline-css",
+    "outlook",
+    "transactional-email",
+    "lifecycle-marketing",
+    "deliverability",
+    "accessibility",
+    "dark-mode"
+  ],
+  "entry": "SKILL.md",
+  "assets": [
+    "assets/templates/responsive-email-starter.html",
+    "assets/templates/transactional-email-starter.html",
+    "assets/templates/plain-text-starter.txt",
+    "assets/snippets/hidden-preheader.html",
+    "assets/snippets/bulletproof-button.html",
+    "assets/snippets/outlook-conditionals.html"
+  ],
+  "references": [
+    "references/email-types.md",
+    "references/copywriting.md",
+    "references/responsive-html.md",
+    "references/accessibility.md",
+    "references/deliverability.md",
+    "references/platform-notes.md",
+    "references/qa-checklist.md"
+  ]
+}

@@ -1,0 +1,15 @@
+{{subject}}
+
+{{opening}}
+
+{{main_message}}
+
+{{cta_label}}:
+{{cta_url}}
+
+{{supporting_details}}
+
+{{terms_or_footer}}
+
+Unsubscribe or manage preferences:
+{{unsubscribe_url}}
